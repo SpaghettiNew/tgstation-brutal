@@ -4,9 +4,18 @@
 		{
 			"type": "auxtools",
 			"request": "launch",
+			"name": "Compile DM and Launch DreamDaemon",
+			"preLaunchTask": "Compile DM",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
+			"server": "dreamdaemon",
+			"defines": ["CBT"]
+		},
+		{
+			"type": "auxtools",
+			"request": "launch",
 			"name": "Launch DreamDaemon (With selected flags)",
 			"preLaunchTask": "Build All",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamdaemon",
 			"defines": ["CBT"]
 		},
@@ -15,7 +24,7 @@
 			"request": "launch",
 			"name": "Launch DreamDaemon (low memory mode)",
 			"preLaunchTask": "Build All (low memory mode)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamdaemon",
 			"defines": [
 				"CBT",
@@ -29,7 +38,7 @@
 			"request": "launch",
 			"name": "Launch DreamDaemon (absolute minimum)",
 			"preLaunchTask": "Build All (absolute minimum)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamdaemon",
 			"defines": [
 				"CBT",
@@ -45,7 +54,7 @@
 			"request": "launch",
 			"name": "Launch DreamDaemon (testing)",
 			"preLaunchTask": "Build All (testing)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamdaemon",
 			"defines": [
 				"CBT",
@@ -60,7 +69,7 @@
 			"request": "launch",
 			"name": "Launch DreamDaemon (testing + low memory mode)",
 			"preLaunchTask": "Build All (testing + low memory mode)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamdaemon",
 			"defines": [
 				"CBT",
@@ -78,7 +87,7 @@
 			"request": "launch",
 			"name": "Launch DreamDaemon (map testing)",
 			"preLaunchTask": "Build All (map testing)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamdaemon",
 			"defines": ["CBT", "TESTING", "MAP_TEST"]
 		},
@@ -87,7 +96,7 @@
 			"request": "launch",
 			"name": "Launch DreamSeeker (With selected flags)",
 			"preLaunchTask": "Build All",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamseeker",
 			"defines": ["CBT"]
 		},
@@ -96,7 +105,7 @@
 			"request": "launch",
 			"name": "Launch DreamSeeker (low memory mode)",
 			"preLaunchTask": "Build All (low memory mode)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamseeker",
 			"defines": [
 				"CBT",
@@ -110,7 +119,7 @@
 			"request": "launch",
 			"name": "Launch DreamSeeker (absolute minimum)",
 			"preLaunchTask": "Build All (absolute minimum)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamseeker",
 			"defines": [
 				"CBT",
@@ -126,7 +135,7 @@
 			"request": "launch",
 			"name": "Launch DreamSeeker (testing)",
 			"preLaunchTask": "Build All (testing)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamseeker",
 			"defines": [
 				"CBT",
@@ -141,7 +150,7 @@
 			"request": "launch",
 			"name": "Launch DreamSeeker (testing + low memory mode)",
 			"preLaunchTask": "Build All (testing + low memory mode)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamseeker",
 			"defines": [
 				"CBT",
@@ -159,7 +168,7 @@
 			"request": "launch",
 			"name": "Launch DreamSeeker (map testing)",
 			"preLaunchTask": "Build All (map testing)",
-			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
+			"dmb": "${workspaceFolder}/tgstation.dmb",
 			"server": "dreamseeker",
 			"defines": ["CBT", "TESTING", "MAP_TEST"]
 		},
@@ -169,7 +178,7 @@
 			"request": "launch",
 			"program": "${command:dreammaker.returnDreamDaemonPath}",
 			"cwd": "${workspaceRoot}",
-			"args": ["${command:dreammaker.getFilenameDmb}", "-trusted"],
+			"args": ["tgstation.dmb", "-trusted"],
 			"preLaunchTask": "Build All"
 		},
 		{
@@ -178,7 +187,7 @@
 			"request": "launch",
 			"program": "${command:dreammaker.returnDreamDaemonPath}",
 			"cwd": "${workspaceRoot}",
-			"args": ["${command:dreammaker.getFilenameDmb}", "-trusted"],
+			"args": ["tgstation.dmb", "-trusted"],
 			"preLaunchTask": "Build All (low memory mode)"
 		},
 		{
